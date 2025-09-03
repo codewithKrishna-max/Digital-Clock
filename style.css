@@ -1,0 +1,28 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #f4f4f9;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.clock-container {
+  background: silver;
+  padding: 20px 40px;
+  border-radius: 12px;
+  box-shadow: 0 6px 16px rgba(0,0,0,0.1);
+  text-align: center;
+}
+
+.clock {
+  font-size: 48px;
+  font-weight: bold;
+  margin: 10px 0;
+  color: #4f46e5; /* digits color */
+}
+
+.date {
+  font-size: 18px;
+  color: #555;
+}
